@@ -3,7 +3,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import HomePage from "./pages/HomePage.jsx";
 import { GlobalProvider } from "./contexts/GlobalContext.jsx";
 import DefaultLayout from "./layouts/DefaultLayout.jsx";
-import PostPage from "./pages/PostPage.jsx";
+import ProjectPage from "./pages/ProjectPage.jsx";
 
 function App() {
   return (
@@ -12,7 +12,7 @@ function App() {
         <Routes>
           <Route element={<DefaultLayout />}>
             <Route path="/" element={<HomePage />} />
-            <Route path="/projects/:id" element={<PostPage />} />
+            <Route path="/projects/:id" element={<ProjectPage />} />
           </Route>
         </Routes>
       </BrowserRouter>

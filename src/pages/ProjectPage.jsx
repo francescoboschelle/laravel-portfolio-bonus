@@ -2,7 +2,7 @@ import { useParams } from "react-router-dom";
 import Card from "../components/Card";
 import useGlobalContext from "../contexts/useGlobalContext";
 
-export default function PostPage() {
+export default function ProjectPage() {
   const { id } = useParams();
   const projects = useGlobalContext();
   const project = projects.find((project) => project.id.toString() === id);
